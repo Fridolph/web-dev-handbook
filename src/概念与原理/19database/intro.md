@@ -1,8 +1,12 @@
 # 数据库概念
 
-> 以 PostgreSQL 为主线，逐步整理数据建模、事务、MVCC、索引和查询优化等基础概念。概念文章将随学习进度补充。
+> 以 PostgreSQL 为主线，逐步整理数据建模、事务、MVCC、索引和查询优化，并结合 Redis 理解缓存与业务数据的分工。概念文章将随学习进度补充。
 
 目前可先阅读[PostgreSQL 与 MySQL 对比及选型](/学习自测/19database/q_database_1-postgresql_vs_mysql)，建立整体认识。
+
+## Redis 与缓存
+
+- [Redis 与关系型数据库：缓存、读写与持久化](./s_database_1-redis_cache)：从数据库分工、热点读取和写入性能出发，理解 RDB / AOF、复制、事务边界、Cache-Aside、一致性与故障保护，再关联 NestJS 的会话和权限场景。
 
 ## ORM 与数据库演进
 

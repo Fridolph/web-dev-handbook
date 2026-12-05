@@ -98,6 +98,7 @@ export default [
     link: useConceptIntro('database'),
     items: [
       { text: '数据库学习入口', link: useConceptIntro('database') },
+      useConceptItem('Redis：缓存、读写与持久化', 'database', 1, 'redis_cache'),
     ],
   },
   {
