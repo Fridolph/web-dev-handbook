@@ -89,12 +89,14 @@ Authorization: Bearer <access_token>
     ↓
 建立可信身份上下文，例如 request.user
     ↓
-授权 Guard 判断角色或权限；Service 检查具体资源归属
+授权 Guard 判断角色或权限；Service 检查具体资源归属和租户边界
     ↓
 执行业务并返回结果
 ```
 
 登录接口通常对匿名用户开放，但仍需输入校验、限流及账号保护；密码应使用 Argon2id、bcrypt 等专用密码哈希方案保存，不能明文存储或用普通快速哈希替代。
+
+密码验证数据如何保存、盐为什么不需要保密，以及泄露后如何抵抗离线猜测，见[密码哈希、加盐与存储](../10safe/s_safe_8-password_hashing)和[彩虹表攻击](../10safe/s_safe_7-rainbow_tables)。访问数据库仍需[参数化查询](../10safe/s_safe_6-sql_injection)，JWT 认证不能防 SQL 注入。
 
 普通用户携带有效 Token 修改他人的草稿，仍应被拒绝。这类资源归属检查通常适合放在业务层，并在数据库查询或更新条件中约束当前用户，不能只依赖前端隐藏按钮。
 
@@ -111,7 +113,7 @@ NestJS 的 Guard 早于 Pipe 执行，因此不能假定 Guard 收到的路由�
 | AuthService | 校验凭证、签发令牌、管理刷新会话 |
 | JwtModule / JwtService | 配置可信密钥，执行签发和验证 |
 | 认证 Guard | 提取 Token、验证凭证、建立身份上下文 |
-| 授权 Guard | 根据路由元数据检查角色、权限等规则 |
+| 授权 Guard | 根据路由元数据检查角色、权限等规则；复杂策略见[权限控制模型](./s_nestjs_13-authorization_models) |
 | 业务 Service | 检查资源归属、数据状态等业务权限 |
 
 也可以借助 Passport 的 Strategy 与 Guard 接入认证机制，并非必须自行编写全部解析与验证逻辑。

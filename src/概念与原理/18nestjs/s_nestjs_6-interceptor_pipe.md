@@ -73,6 +73,8 @@ export class CacheInterceptor implements NestInterceptor {
 }
 ```
 
+以上是机制示意，不是生产缓存实现：仅用 URL 作键可能泄露用户或租户数据，真值判断会误把 `0`、`false` 等视为未命中，异步回填还需显式处理错误。`CacheService`、TTL 单位和存储适配器需按实际项目定义，不能由这个片段推断已经使用 Redis。完整的缓存读写、失效与回源保护见[Redis 与关系型数据库](../19database/s_database_1-redis_cache)。
+
 ## 管道（Pipe）
 
 实现 `PipeTransform` 接口：
