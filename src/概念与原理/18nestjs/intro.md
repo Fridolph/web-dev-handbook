@@ -1,6 +1,6 @@
 # NestJS 学习入口
 
-> 从前端经验走向服务端开发，整理 NestJS 的概念、分层与工程实践。当前收录 14 篇概念文章，随课程学习和实践持续补充。
+> 从前端经验走向服务端开发，整理 NestJS 的概念、分层与工程实践。
 
 ## 零散笔记可以放在哪里？
 
@@ -22,6 +22,7 @@
 - :white_check_mark: [模块系统](./s_nestjs_2-module) — @Module、根/功能/共享/全局/动态模块
 - :white_check_mark: [控制器](./s_nestjs_3-controller) — 路由装饰器、@Param/@Query/@Body、DTO
 - :white_check_mark: [MVC 与 DTO / DAO 分层](./s_nestjs_11-layering_dto_dao) — 数据契约、运行时校验、ORM 与业务边界
+- :white_check_mark: [API 契约、幂等与分页](./s_nestjs_15-api_contracts) — HTTP 方法、字段语义、错误与重试
 - :white_check_mark: [提供者与 DI](./s_nestjs_4-provider) — @Injectable、自定义 Provider、作用域、循环依赖
 - :white_check_mark: [中间件与守卫](./s_nestjs_5-middleware_guard) — 执行顺序、JWT 认证、角色权限
 - :white_check_mark: [认证、授权与 JWT](./s_nestjs_12-authentication_jwt) — Session、OAuth、Token 验证、刷新与 API 安全
@@ -32,3 +33,6 @@
 - :white_check_mark: [ORM 对比与数据库迁移](./s_nestjs_14-orm_migrations) — TypeORM / Prisma 复习、迁移操作与企业实践
 - :white_check_mark: [测试](./s_nestjs_9-testing) — 单元测试、E2E、TestingModule、Mock 依赖
 - :white_check_mark: [全栈实践](./s_nestjs_10-fullstack) — 类型共享、Swagger、文件上传、WebSocket、部署
+- :white_check_mark: [异步任务与消息队列](./s_nestjs_16-async_jobs) — 任务恢复、重复消费、服务拆分
+- :white_check_mark: [对象存储与搜索索引](./s_nestjs_17-storage_search) — 直传、下载授权、Elasticsearch
+- :white_check_mark: [可观测性与服务韧性](./s_nestjs_18-observability_resilience) — 日志、指标、追踪和下游故障

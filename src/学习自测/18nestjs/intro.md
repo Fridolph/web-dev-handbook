@@ -9,10 +9,11 @@
 - :white_check_mark: [模块与 DI 实战](./q_nestjs_2-module_di) — Request Scope性能/循环依赖/动态模块/Monorepo共享
 - :white_check_mark: [AOP & 数据库实战](./q_nestjs_3-aop) — 多种认证方式/响应包装/ValidationPipe/ORM选型/连接池泄漏
 - :white_check_mark: [全栈 & 部署实战](./q_nestjs_4-fullstack) — 类型共享/Swagger/微服务选型/Docker+PM2+Nginx/WebSocket实时推送
+- :white_check_mark: [API 契约、权限与测试](./q_nestjs_8-api_engineering) — PUT/PATCH、幂等、分页、越权与测试分层
+- :white_check_mark: [异步任务、上传与排障](./q_nestjs_9-async_operations) — 队列可靠性、预签名直传、慢接口与降级
 
 ## 待整理问题
 
-- NestJS 微服务架构设计
 - NestJS + GraphQL 实践
 - NestJS 性能调优与压测
 

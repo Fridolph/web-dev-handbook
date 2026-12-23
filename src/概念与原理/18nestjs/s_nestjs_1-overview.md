@@ -47,6 +47,21 @@ src/
 │   └── dto/             # 数据传输对象
 ```
 
+## 与 Java 后端生态的能力对照
+
+熟悉 Spring Boot 项目时，可以按职责找到对应的 NestJS 学习入口。框架的生命周期、校验规则和事务集成仍应分别核对。
+
+| 能力 | Java 生态常用工具 | Node.js / NestJS 常用工具 |
+| --- | --- | --- |
+| 依赖管理与构建 | Maven、Gradle | npm、pnpm 与 TypeScript 构建 |
+| Web 应用和依赖注入 | Spring Boot、Spring MVC | NestJS Module、Controller、Provider |
+| 参数校验 | Bean Validation | ValidationPipe 搭配 class-validator，或 Zod 管道 |
+| 数据访问与映射 | MyBatis、JPA | TypeORM、Prisma、Drizzle |
+| 数据库迁移 | Flyway、Liquibase | ORM 迁移或独立 SQL 迁移工具 |
+| 统一异常响应 | Controller Advice | Exception Filter |
+
+接手不同技术栈时，可以沿一条创建接口找到校验、权限、事务和错误返回。参见 [NestJS 分层](./s_nestjs_11-layering_dto_dao) · [Spring Web MVC](https://docs.spring.io/spring-framework/reference/web/webmvc.html)。
+
 ## 第一个 NestJS 应用
 
 ```typescript

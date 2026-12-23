@@ -4,6 +4,13 @@
 
 目前可先阅读[PostgreSQL 与 MySQL 对比及选型](/学习自测/19database/q_database_1-postgresql_vs_mysql)，建立整体认识。
 
+## 关系型数据库基础
+
+- [关系建模与 SQL 查询](./s_database_2-modeling_sql) 从用户、角色和菜单理解约束、关联、JOIN 与聚合。
+- [索引、执行计划与慢 SQL](./s_database_3-index_query_plan) 理解 B-tree 联合索引，并用计划核对真实访问路径。
+- [事务、MVCC 与并发控制](./s_database_4-transactions_concurrency) 复习 ACID、隔离级别、锁和版本条件更新。
+- [关系模型与文档模型选型](./s_database_5-document_model) 比较关系表、MongoDB 文档和 PostgreSQL JSONB。
+
 ## Redis 与缓存
 
 - [Redis 与关系型数据库：缓存、读写与持久化](./s_database_1-redis_cache)：从数据库分工、热点读取和写入性能出发，理解 RDB / AOF、复制、事务边界、Cache-Aside、一致性与故障保护，再关联 NestJS 的会话和权限场景。

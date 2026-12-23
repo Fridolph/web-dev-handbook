@@ -12,6 +12,7 @@ export default [
       useConceptItem('Node 进程管理与优雅停机', 'deploy', 4, 'node_process'),
       useConceptItem('发布、验证与回滚', 'deploy', 5, 'release'),
       useConceptItem('Docker 与部署边界', 'deploy', 6, 'docker'),
+      useConceptItem('Kubernetes 入门', 'deploy', 7, 'kubernetes'),
     ],
   },
   {
@@ -80,6 +81,7 @@ export default [
       useConceptItem('模块系统', 'nestjs', 2, 'module'),
       useConceptItem('控制器', 'nestjs', 3, 'controller'),
       useConceptItem('MVC 与 DTO / DAO 分层', 'nestjs', 11, 'layering_dto_dao'),
+      useConceptItem('API 契约、幂等与分页', 'nestjs', 15, 'api_contracts'),
       useConceptItem('提供者与 DI', 'nestjs', 4, 'provider'),
       useConceptItem('中间件与守卫', 'nestjs', 5, 'middleware_guard'),
       useConceptItem('认证、授权与 JWT', 'nestjs', 12, 'authentication_jwt'),
@@ -90,6 +92,9 @@ export default [
       useConceptItem('ORM 对比与数据库迁移', 'nestjs', 14, 'orm_migrations'),
       useConceptItem('测试', 'nestjs', 9, 'testing'),
       useConceptItem('全栈实践', 'nestjs', 10, 'fullstack'),
+      useConceptItem('异步任务与消息队列', 'nestjs', 16, 'async_jobs'),
+      useConceptItem('对象存储与搜索索引', 'nestjs', 17, 'storage_search'),
+      useConceptItem('可观测性与服务韧性', 'nestjs', 18, 'observability_resilience'),
     ],
   },
   {
@@ -98,6 +103,10 @@ export default [
     link: useConceptIntro('database'),
     items: [
       { text: '数据库学习入口', link: useConceptIntro('database') },
+      useConceptItem('关系建模与 SQL 查询', 'database', 2, 'modeling_sql'),
+      useConceptItem('索引、执行计划与慢 SQL', 'database', 3, 'index_query_plan'),
+      useConceptItem('事务、MVCC 与并发控制', 'database', 4, 'transactions_concurrency'),
+      useConceptItem('关系模型与文档模型选型', 'database', 5, 'document_model'),
       useConceptItem('Redis：缓存、读写与持久化', 'database', 1, 'redis_cache'),
     ],
   },

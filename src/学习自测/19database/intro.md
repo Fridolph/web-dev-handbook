@@ -5,6 +5,8 @@
 ## 目录
 
 - :white_check_mark: [PostgreSQL 与 MySQL 对比及选型](./q_database_1-postgresql_vs_mysql) — 类型与扩展/JSONB/事务与并发/DDL/选型理由
+- :white_check_mark: [SQL 建模、索引与并发](./q_database_2-sql_concurrency) — 菜单关联表、慢 SQL、乐观锁与文档模型
+- :white_check_mark: [Redis 与缓存一致性](./q_database_3-redis_cache) — 缓存选型、删缓存失败、热点和重建
 
 ## 相关学习入口
 
