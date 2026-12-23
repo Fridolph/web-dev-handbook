@@ -74,6 +74,8 @@ export default [
       useSelfTestItem('模块与 DI 实战', 'nestjs', 2, 'module_di'),
       useSelfTestItem('AOP & 数据库实战', 'nestjs', 3, 'aop'),
       useSelfTestItem('全栈 & 部署实战', 'nestjs', 4, 'fullstack'),
+      useSelfTestItem('API 契约、权限与测试', 'nestjs', 8, 'api_engineering'),
+      useSelfTestItem('异步任务、上传与排障', 'nestjs', 9, 'async_operations'),
     ],
   },
   {
@@ -82,6 +84,16 @@ export default [
     link: useSelfTestIntro('database'),
     items: [
       useSelfTestItem('PostgreSQL 与 MySQL 对比及选型', 'database', 1, 'postgresql_vs_mysql'),
+      useSelfTestItem('SQL 建模、索引与并发', 'database', 2, 'sql_concurrency'),
+      useSelfTestItem('Redis 与缓存一致性', 'database', 3, 'redis_cache'),
+    ],
+  },
+  {
+    text: '开发与部署',
+    collapsed: true,
+    link: useSelfTestIntro('deploy'),
+    items: [
+      useSelfTestItem('发布、容器与线上排障', 'deploy', 1, 'delivery_troubleshooting'),
     ],
   },
   {

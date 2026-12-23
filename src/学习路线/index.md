@@ -23,6 +23,20 @@
 | 5. 接入 AI 能力 | [Prompt](/概念与原理/17ai/s_ai_22-prompt_engineering)、[RAG](/概念与原理/17ai/s_ai_23-rag)、[Agent](/概念与原理/17ai/s_ai_24-agent) | 先做笔记摘要或检索，再尝试有边界的工具调用 | 输入输出样例、失败案例、效果与成本 |
 | 6. 用数据改进 | [性能优化](/性能优化/index) | 选一个瓶颈，先测量，再比较改进前后 | 环境、基线、测量方法、结果和取舍 |
 
+## 后端开发与 AI 项目复习地图
+
+以 AI 知识库问答为例，先完成用户登录、文档上传、会话和问答的一条链路，再根据真实瓶颈扩展。下面的优先级对应学习项目的阶段。
+
+| 优先级 | 概念入口 | 学习自测与项目目标 |
+| --- | --- | --- |
+| P0 服务端基础 | [HTTP](/概念与原理/04http/intro) · [Node.js](/概念与原理/05node/intro) · [API 契约](/概念与原理/18nestjs/s_nestjs_15-api_contracts) | 画出一条请求链路，解释字段、错误、幂等与分页。[Node.js 自测](/学习自测/05node/q_node_1-base) · [API 自测](/学习自测/18nestjs/q_nestjs_8-api_engineering) |
+| P0 数据与安全 | [数据库](/概念与原理/19database/intro) · [认证授权](/概念与原理/18nestjs/s_nestjs_12-authentication_jwt) · [Web 安全](/概念与原理/10safe/intro) · [NestJS 测试](/概念与原理/18nestjs/s_nestjs_9-testing) | 为用户、文档、分片、会话和消息建模，验证越权、并发和失败回滚。[数据库自测](/学习自测/19database/intro) · [Web 安全自测](/学习自测/10safe/q_safe_4-security_review) |
+| P0 AI 应用与交付 | [模型调用](/概念与原理/17ai/s_ai_35-model_call) · [流式输出](/概念与原理/17ai/s_ai_19-streaming) · [RAG](/概念与原理/17ai/s_ai_23-rag) · [开发与部署](/概念与原理/20deploy/intro) | 演示一次问答、引用及失败处理，记录部署和验证过程。[RAG 自测](/学习自测/17ai/q_ai_15-rag) · [部署自测](/学习自测/20deploy/intro) |
+| P1 按需扩展 | [Redis](/概念与原理/19database/s_database_1-redis_cache) · [文档模型](/概念与原理/19database/s_database_5-document_model) · [对象存储](/概念与原理/18nestjs/s_nestjs_17-storage_search) · [发布流程](/概念与原理/20deploy/s_deploy_5-release) | 选择一个实际瓶颈，验证缓存、上传或交付的变化。需要独立的文档处理工具时，再评估 Python 服务或脚本的边界。[缓存自测](/学习自测/19database/q_database_3-redis_cache) |
+| P2 架构进阶 | [队列与微服务](/概念与原理/18nestjs/s_nestjs_16-async_jobs) · [搜索索引](/概念与原理/18nestjs/s_nestjs_17-storage_search) · [可观测性](/概念与原理/18nestjs/s_nestjs_18-observability_resilience) · [Kubernetes](/概念与原理/20deploy/s_deploy_7-kubernetes) | 解释什么时候值得引入、怎样处理失败，以及增加了哪些运维成本。[后端场景自测](/学习自测/18nestjs/q_nestjs_9-async_operations) |
+
+做项目复盘时，准备六个问题。目标用户和问题是什么？整体链路是什么，自己负责哪段？最难的取舍是什么？如何验证正确性、效果与性能？怎样处理失败、并发和权限？还存在哪些限制？把实际工作经验、个人实践和概念学习分别标明。
+
 ## 几个项目分别负责什么？
 
 | 载体 | 用途 | 入口 |
