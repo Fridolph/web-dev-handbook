@@ -1,5 +1,5 @@
 > 2024 年 AI 浪潮席卷整个行业，前端开发者也需了解 AI / 大模型的基础概念及应用场景。
-> 本版块涵盖 **38 个核心概念**，按三大板块整理。
+> 本版块涵盖 **39 个核心概念**，按三大板块整理。
 
 ## AI & 大模型基础
 
@@ -45,5 +45,6 @@
 - :white_check_mark: [模型幻觉](./s_ai_20-hallucination)
 - :white_check_mark: [上下文窗口](./s_ai_21-context_window)
 - :white_check_mark: [RAG 检索增强生成](./s_ai_23-rag)
+- :white_check_mark: [RAG 进阶：Agentic、权限、分块与评估](./s_ai_39-rag_advanced)
 - :white_check_mark: [向量数据库](./s_ai_26-vector_database)
 - :white_check_mark: [AI 安全与护栏](./s_ai_30-safety)
