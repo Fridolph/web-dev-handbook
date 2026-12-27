@@ -68,6 +68,7 @@ export default [
       useConceptItem('模型幻觉', 'ai', 20, 'hallucination'),
       useConceptItem('上下文窗口', 'ai', 21, 'context_window'),
       useConceptItem('RAG 检索增强生成', 'ai', 23, 'rag'),
+      useConceptItem('RAG 进阶：Agentic、权限、分块与评估', 'ai', 39, 'rag_advanced'),
       useConceptItem('向量数据库', 'ai', 26, 'vector_database'),
       useConceptItem('AI 安全与护栏', 'ai', 30, 'safety'),
     ],

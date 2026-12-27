@@ -1,4 +1,4 @@
-> AI 学习自测，按**三大板块**分类整理。通过 **31 道**场景问题回顾原理与应用。
+> AI 学习自测，按**三大板块**分类整理。通过 **32 道**场景问题回顾原理与应用。
 > 每道题均附精炼回答 + 概念与原理参考链接。
 
 ## AI & LLM（18 题）
@@ -39,12 +39,13 @@
 - :white_check_mark: [MCP 协议是什么？和 A2A 协议有什么区别？](./q_ai_18-mcp)
 - :white_check_mark: [Multi-Agent 系统的编排模式？前端应用？](./q_ai_19-multi_agent)
 
-## AI 相关（3 题）
+## AI 相关（4 题）
 
 知识增强与检索技术，持续扩展中。
 
 - :white_check_mark: [什么是 RAG？前端如何实现 RAG 对话？](./q_ai_15-rag)
 - :white_check_mark: [混合检索 RAG 的流程？RRF 和 Graph RAG 是什么？](./q_ai_31-rag_hybrid_graph)
+- :white_check_mark: [RAG 进阶：Agentic、权限、分块与评估](./q_ai_32-rag_advanced)
 - :white_check_mark: [向量数据库是什么？前端能用吗？vs 传统数据库？](./q_ai_20-vector_database)
 
 > 💡 每道题文末有概念与原理文章链接，方便深入温习。
