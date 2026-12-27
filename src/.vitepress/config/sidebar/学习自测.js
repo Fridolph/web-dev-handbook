@@ -56,6 +56,7 @@ export default [
     collapsed: true,
     items: [
       useSelfTestItem('RAG 检索增强生成', 'ai', 15, 'rag'),
+      useSelfTestItem('混合检索 RAG 与 Graph RAG', 'ai', 31, 'rag_hybrid_graph'),
       useSelfTestItem('向量数据库与搜索', 'ai', 20, 'vector_database'),
       // TODO: AI 安全与护栏
       // TODO: LangChain / AI SDK
